@@ -1,0 +1,412 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #f4efff;
+  color: #302052;
+  min-height: 100vh;
+  padding: 25px;
+}
+
+.dashboard {
+  max-width: 1450px;
+  margin: auto;
+}
+
+/* HEADER */
+
+.header {
+  background: linear-gradient(120deg, #5931bd, #8658e8);
+  color: white;
+  padding: 30px 40px;
+  border-radius: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  box-shadow: 0 10px 30px rgba(94, 55, 190, 0.2);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.brand-icon {
+  font-size: 55px;
+}
+
+.brand h1 {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.brand p {
+  font-size: 15px;
+  opacity: 0.9;
+}
+
+.date-box {
+  background: rgba(255,255,255,0.18);
+  padding: 14px 20px;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+/* HERO */
+
+.hero {
+  margin-top: 22px;
+  padding: 30px;
+  border-radius: 22px;
+  background: linear-gradient(120deg, #e6d9ff, #faf7ff);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  border: 1px solid #e0d2ff;
+}
+
+.hero-text h2 {
+  color: #48258f;
+  font-size: 26px;
+  margin-bottom: 12px;
+}
+
+.hero-text p {
+  color: #65528e;
+  font-size: 16px;
+}
+
+.stats {
+  display: flex;
+  gap: 15px;
+}
+
+.stat-card {
+  background: white;
+  padding: 20px;
+  min-width: 145px;
+  text-align: center;
+  border-radius: 17px;
+  border: 1px solid #e8defe;
+  box-shadow: 0 5px 15px rgba(90, 60, 150, 0.06);
+}
+
+.stat-card span {
+  font-size: 27px;
+}
+
+.stat-card h2 {
+  margin: 10px 0 5px;
+  color: #5836ae;
+  font-size: 23px;
+}
+
+.stat-card p {
+  font-size: 12px;
+  color: #75678e;
+}
+
+/* ADD MEDICINE */
+
+.add-section {
+  margin-top: 22px;
+  padding: 30px;
+  background: white;
+  border-radius: 22px;
+  border: 1px solid #e7dcff;
+  box-shadow: 0 8px 25px rgba(90, 60, 150, 0.06);
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.section-title span {
+  font-size: 27px;
+}
+
+.section-title h2 {
+  font-size: 23px;
+  color: #48258f;
+}
+
+form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 700;
+  color: #40305e;
+}
+
+input {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #ded2f8;
+  border-radius: 11px;
+  outline: none;
+  background: #fcfaff;
+  font-family: inherit;
+  font-size: 14px;
+  color: #302052;
+  transition: 0.2s;
+}
+
+input:focus {
+  border-color: #8058dc;
+  box-shadow: 0 0 0 4px rgba(128, 88, 220, 0.1);
+}
+
+.add-button {
+  grid-column: 1 / -1;
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 12px;
+  color: white;
+  background: linear-gradient(100deg, #6035c4, #9060ec);
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.add-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 7px 17px rgba(96, 53, 196, 0.2);
+}
+
+/* HEALTH MESSAGE */
+
+.health-message {
+  margin-top: 25px;
+  padding: 22px;
+  background: #f7f2ff;
+  border-radius: 15px;
+  text-align: center;
+  color: #7045c6;
+}
+
+.health-message span {
+  font-size: 30px;
+}
+
+.health-message h2 {
+  font-size: 23px;
+  margin-top: 8px;
+}
+
+.health-message p {
+  margin-top: 10px;
+  color: #8b70cb;
+}
+
+/* MEDICINE LIST */
+
+.list-section {
+  margin-top: 22px;
+  padding: 28px;
+  background: white;
+  border-radius: 22px;
+  border: 1px solid #e7dcff;
+  box-shadow: 0 8px 25px rgba(90, 60, 150, 0.06);
+}
+
+.list-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.list-heading h2 {
+  color: #48258f;
+  font-size: 23px;
+}
+
+.list-heading button {
+  background: #eee5ff;
+  color: #6339bb;
+}
+
+.medicine {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 20px;
+  margin-bottom: 14px;
+  background: #fbf9ff;
+  border: 1px solid #e9e0fa;
+  border-radius: 16px;
+  transition: 0.2s;
+}
+
+.medicine:hover {
+  border-color: #cbb8f5;
+  transform: translateY(-2px);
+}
+
+.medicine-icon {
+  width: 70px;
+  height: 70px;
+  background: #eee5ff;
+  border-radius: 15px;
+  display: grid;
+  place-items: center;
+  font-size: 35px;
+  flex-shrink: 0;
+}
+
+.medicine-info {
+  flex: 1;
+}
+
+.medicine-info h3 {
+  font-size: 19px;
+  color: #35204f;
+  margin-bottom: 9px;
+  text-transform: capitalize;
+}
+
+.medicine-info p {
+  color: #74658d;
+  font-size: 14px;
+  margin-top: 7px;
+}
+
+.medicine-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.medicine-actions button,
+.list-heading button {
+  border: none;
+  border-radius: 10px;
+  padding: 12px 17px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.edit-button {
+  background: #673bc5;
+  color: white;
+}
+
+.delete-button {
+  background: #ed4964;
+  color: white;
+}
+
+.medicine-actions button:hover,
+.list-heading button:hover {
+  opacity: 0.85;
+  transform: translateY(-2px);
+}
+
+.empty-message {
+  text-align: center;
+  padding: 35px 10px;
+  color: #8b7ca4;
+}
+
+/* FOOTER */
+
+footer {
+  text-align: center;
+  padding: 30px 10px;
+  color: #7652bf;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 850px) {
+  .hero {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .stats {
+    flex-wrap: wrap;
+  }
+
+  .stat-card {
+    flex: 1;
+  }
+
+  .medicine {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 22px;
+  }
+
+  .brand h1 {
+    font-size: 23px;
+  }
+
+  .brand-icon {
+    font-size: 38px;
+  }
+
+  form {
+    grid-template-columns: 1fr;
+  }
+
+  .add-section,
+  .list-section {
+    padding: 20px;
+  }
+
+  .stats {
+    flex-direction: column;
+  }
+
+  .medicine-actions {
+    width: 100%;
+  }
+
+  .medicine-actions button {
+    flex: 1;
+  }
+
+  .list-heading h2 {
+    font-size: 18px;
+  }
+}
